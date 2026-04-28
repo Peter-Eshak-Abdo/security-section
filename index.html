@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Security App</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body class="bg-gray-50 min-h-screen flex items-center justify-center p-4">
+
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-2xl border border-gray-200">
+      <h1 class="text-3xl font-bold text-center text-blue-600 mb-6">Security Crypto App</h1>
+
+      <div class="space-y-6">
+        <!-- Operation Type -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Operation Type</label>
+          <select id="operation"
+            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+            <option value="encrypt">Encryption</option>
+            <option value="decrypt">Decryption</option>
+          </select>
+        </div>
+
+        <!-- Algorithm Selection -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Algorithm</label>
+          <select id="algorithm"
+            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+            <option value="caesar">Caesar Cipher</option>
+            <option value="vigenere">Vigenere Cipher</option>
+            <option value="railfence">Rail Fence</option>
+            <option value="monoalphabetic">Monoalphabetic</option>
+            <!-- يمكنك إضافة باقي الخيارات هنا -->
+          </select>
+        </div>
+
+        <!-- Text Input -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Text (Plain/Cipher)</label>
+          <textarea id="inputText" rows="3"
+            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none"
+            placeholder="Enter your text here..."></textarea>
+        </div>
+
+        <!-- Key Input -->
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-2">Key</label>
+          <input type="text" id="keyInput"
+            class="w-full p-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 outline-none"
+            placeholder="Enter key (Number or Text based on Algo)">
+          <p id="keyHint" class="text-xs text-gray-500 mt-1">Hint: Caesar needs a number.</p>
+        </div>
+
+        <!-- Action Button -->
+        <button id="processBtn"
+          class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition duration-200">
+          Process
+        </button>
+
+        <!-- Output Result -->
+        <div class="mt-6">
+          <label class="block text-sm font-medium text-gray-700 mb-2">Result</label>
+          <div id="outputText"
+            class="w-full p-4 bg-gray-100 border border-gray-300 rounded-lg min-h-[80px] break-words font-mono text-lg text-gray-800">
+            ...
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+
+</html>
