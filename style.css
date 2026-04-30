@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&display=swap');
+
+body {
+  font-family: 'Cairo', sans-serif;
+}
+
+.step-box {
+  background-color: #f8fafc;
+  border-right: 4px solid #3b82f6;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  font-family: monospace;
+  direction: ltr;
+  text-align: left;
+}
+
+.matrix {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 5px;
+  width: max-content;
+  margin: 10px 0;
+}
+
+.matrix-cell {
+  border: 1px solid #cbd5e1;
+  padding: 5px 10px;
+  text-align: center;
+  background: white;
+  font-weight: bold;
+}
+
+.hidden {
+  display: none !important;
+}
+
+#processBtn {
+  margin-bottom: 10px;
+}
